@@ -1,5 +1,6 @@
 'use strict';
 
+const crypto = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const { Feed } = require('feed');
@@ -89,20 +90,22 @@ function formatInlineMarkup(value) {
     .replace(/<sub>(.*?)<\/sub>/gi, '\\textsubscript{$1}')
     .replace(/<sup>(.*?)<\/sup>/gi, '\\textsuperscript{$1}');
 
-  return normalized
-    .split(/(\\text(?:sub|super)script\{[^{}]*\})/g)
-    .map((part) => {
-      const match = /^\\text(sub|super)script\{([^{}]*)\}$/.exec(part);
-      if (match) {
-        const tagName = match[1] === 'sub' ? 'sub' : 'sup';
-        return `<${tagName}>${escapeHtml(match[2])}</${tagName}>`;
-      }
+  const escaped = escapeHtml(normalized)
+    .replace(/\*\*([^\s*](?:[^*]*[^\s*])?)\*\*/g, '<strong>$1</strong>')
+    .replace(/(?<!\w)\*([^\s*](?:[^*]*[^\s*])?)\*/g, '<em>$1</em>');
 
-      return escapeHtml(part)
-        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-        .replace(/\*([^*]+)\*/g, '<em>$1</em>');
-    })
-    .join('');
+  return escaped
+    .replace(/\\textsubscript\{([^{}]*)\}/g, '<sub>$1</sub>')
+    .replace(/\\textsuperscript\{([^{}]*)\}/g, '<sup>$1</sup>');
+}
+
+function buildNewsId(item) {
+  const hash = crypto
+    .createHash('sha1')
+    .update(`${item.date}\n${item.content}`)
+    .digest('hex')
+    .slice(0, 12);
+  return `news-${item.date}-${hash}`;
 }
 
 function toPlainText(value) {
@@ -143,9 +146,13 @@ function buildFeed(config, items) {
         item.data.doi ? `<p><strong>DOI:</strong> <a href="https://doi.org/${encodeURIComponent(item.data.doi)}">${escapeHtml(item.data.doi)}</a></p>` : '',
       ].join('');
 
+      const pubId = item.data.doi
+        ? `doi:${String(item.data.doi).trim().toLowerCase()}`
+        : item.data.id;
+
       feed.addItem({
         title: `[Publication] ${toPlainText(item.data.title || 'Untitled')}`,
-        id: item.data.id,
+        id: pubId,
         link: `${SITE_URL}/publications/#${item.data.id}`,
         description,
         content: description,
@@ -159,10 +166,11 @@ function buildFeed(config, items) {
     const content = formatInlineMarkup(item.data.content);
     const title = toPlainText(item.data.content);
     const description = `<p><strong>Type:</strong> News</p><p>${content}</p>`;
+    const newsId = buildNewsId(item.data);
     feed.addItem({
       title: `[News] ${title.substring(0, 100)}${title.length > 100 ? '...' : ''}`,
-      id: `news-${index}`,
-      link: `${SITE_URL}/`,
+      id: newsId,
+      link: `${SITE_URL}/news/`,
       description,
       content: description,
       author: [{ name: config.author.name, email: config.social.email }],
