@@ -1,15 +1,15 @@
-## Cheng Liu
+## Dr. Cheng Liu
 
-**Ph.D. Candidate in Materials Science**
+**Ph.D. in Materials Science**
 
-Institute of Materials Science of Barcelona (ICMAB-CSIC) & Universitat Autònoma de Barcelona, Bellaterra, Spain
+Institute of Materials Science of Barcelona (ICMAB-CSIC) & Universitat Autònoma de Barcelona (UAB), Bellaterra, Spain
 
-Email: [liuchzzyy@163.com](mailto:liuchzzyy@163.com) · ORCID: [0000-0001-8967-1174](https://orcid.org/0000-0001-8967-1174)
+Email: [liuchzzyy@gmail.com](mailto:liuchzzyy@gmail.com) · ORCID: [0000-0001-8967-1174](https://orcid.org/0000-0001-8967-1174)
 
 ### Education
 
-**Institute of Materials Science of Barcelona (ICMAB-CSIC) & Universitat Autònoma de Barcelona**, Ph.D. in Materials Science, *2021–2026 (expected October 2026)*
-- Ph.D. thesis: *Understanding Neutral Zinc Metal Batteries Enabled by Operando Analysis Methods*.
+**Institute of Materials Science of Barcelona (ICMAB-CSIC) & Universitat Autònoma de Barcelona (UAB)**, Ph.D. in Materials Science, *2021–2026*
+- Ph.D. thesis: *Understanding Neutral Zn/MnO<sub>2</sub> Batteries Enabled by Operando Analysis Methods*.
 
 **Central South University**, M.Sc., *2018–2021*
 - M.Sc. thesis: *Liquid Alloy Interface for Dendrite-Free Metal Anodes*.

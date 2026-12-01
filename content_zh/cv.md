@@ -1,15 +1,15 @@
 ## 刘城
 
-**材料科学博士研究生**
+**材料科学博士**
 
-巴塞罗那材料科学研究所（ICMAB-CSIC）与巴塞罗那自治大学，西班牙贝利亚特拉
+巴塞罗那材料科学研究所（ICMAB-CSIC）与巴塞罗那自治大学（UAB），西班牙贝利亚特拉
 
 邮箱：[liuchzzyy@163.com](mailto:liuchzzyy@163.com) · ORCID：[0000-0001-8967-1174](https://orcid.org/0000-0001-8967-1174)
 
 ### 教育背景
 
-**巴塞罗那材料科学研究所（ICMAB-CSIC）与巴塞罗那自治大学**，材料科学博士，*2021–2026（预计 2026 年 10 月）*
-- 博士论文：*Understanding Neutral Zinc Metal Batteries Enabled by Operando Analysis Methods*。
+**巴塞罗那材料科学研究所（ICMAB-CSIC）与巴塞罗那自治大学（UAB）**，材料科学博士，*2021–2026*
+- 博士论文：*Understanding Neutral Zn/MnO<sub>2</sub> Batteries Enabled by Operando Analysis Methods*。
 
 **中南大学**，硕士，*2018–2021*
 - 硕士论文：*Liquid Alloy Interface for Dendrite-Free Metal Anodes*。

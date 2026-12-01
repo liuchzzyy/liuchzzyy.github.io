@@ -2,16 +2,16 @@
 title = "Dr. Cheng Liu"
 description = "Materials scientist focusing on aqueous Zn–MnO<sub>2</sub> batteries and operando characterization techniques."
 favicon = "/favicon.svg"
-last_updated = "November 22, 2026"
+last_updated = "December 1, 2026"
 
 [author]
 name = "Dr. Cheng Liu"
-title = "Ph.D. Candidate in Materials Science"
+title = "Ph.D. in Materials Science"
 institution = "Institute of Materials Science of Barcelona (ICMAB-CSIC)\nUniversitat Autònoma de Barcelona"
 avatar = "/bio.jpg"
 
 [social]
-email = "liuchzzyy@163.com"
+email = "liuchzzyy@gmail.com"
 location = "Bellaterra, Spain"
 location_url = "https://www.google.com/maps/search/?api=1&query=Institute+of+Materials+Science+of+Barcelona+ICMAB-CSIC+Bellaterra+Spain"
 location_details = [

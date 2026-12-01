@@ -3,6 +3,10 @@ title = "News"
 description = "Research updates and announcements."
 
 [[news]]
+date = "2026-11"
+content = "Graduated with a Ph.D. in Materials Science from the Institute of Materials Science of Barcelona (ICMAB-CSIC) and the Universitat Autònoma de Barcelona (UAB) with the thesis *Understanding Neutral Zn/MnO<sub>2</sub> Batteries Enabled by Operando Analysis Methods*."
+
+[[news]]
 date = "2025-07"
 content = "Published \"Unveiling Capacity Limitations of MnO<sub>2</sub> in Rechargeable Zn Chemistry\" in *Energy & Environmental Science* as first author."
 

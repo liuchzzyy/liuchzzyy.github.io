@@ -3,6 +3,10 @@ title = "新闻动态"
 description = "研究动态与公告。"
 
 [[news]]
+date = "2026-11"
+content = "于巴塞罗那材料科学研究所（ICMAB-CSIC）与巴塞罗那自治大学（UAB）博士毕业，获得材料科学博士学位，博士论文题目为 *Understanding Neutral Zn/MnO<sub>2</sub> Batteries Enabled by Operando Analysis Methods*。"
+
+[[news]]
 date = "2025-07"
 content = "以第一作者在 *Energy & Environmental Science* 发表 \"Unveiling Capacity Limitations of MnO<sub>2</sub> in Rechargeable Zn Chemistry\"。"
 
